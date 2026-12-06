@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-000011", "lang": "uz", "topic": "genetika", "difficulty": "easy",
+    "question": "DNKda adenin (A) qaysi azot asosi bilan juft hosil qiladi?",
+    "options": ["Guanin", "Sitozin", "Timin", "Uratsil"],
+    "answer": 2,
+    "explanation": "DNKda komplementarlik qoidasi: A-T va G-C."
+  },
+  {
+    "id": "bio-000012", "lang": "uz", "topic": "genetika", "difficulty": "easy",
+    "question": "DNK nukleotidi tarkibiga qaysi uglevod kiradi?",
+    "options": ["Riboza", "Dezoksiriboza", "Glyukoza", "Fruktoza"],
+    "answer": 1,
+    "explanation": "DNK nukleotidida dezoksiriboza, RNKda esa riboza bo'ladi."
+  },
+  {
+    "id": "bio-000013", "lang": "uz", "topic": "genetika", "difficulty": "easy",
+    "question": "Odamning tana (somatik) hujayrasida nechta xromosoma bor?",
+    "options": ["23", "44", "46", "48"],
+    "answer": 2,
+    "explanation": "Odamda diploid to'plam 46 ta xromosomadan (23 juft) iborat."
+  },
+  {
+    "id": "bio-000014", "lang": "uz", "topic": "genetika", "difficulty": "medium",
+    "question": "Mendelning birinchi qonuni nimani ifodalaydi?",
+    "options": ["Birinchi avlod duragaylarining bir xilligini", "Belgilarning mustaqil irsiylanishini", "Belgilarning bog'langan irsiylanishini", "Mutatsiyalar tasodifiy bo'lishini"],
+    "answer": 0,
+    "explanation": "Sof liniyalar chatishtirilganda F1 avlodning hammasi bir xil bo'ladi."
+  },
+  {
+    "id": "bio-000015", "lang": "uz", "topic": "genetika", "difficulty": "medium",
+    "question": "Aa x Aa chatishtirilganda (to'liq dominantlikda) avlodlarda fenotip bo'yicha qanday nisbat kuzatiladi?",
+    "options": ["1:1", "3:1", "1:2:1", "9:3:3:1"],
+    "answer": 1,
+    "explanation": "Genotip nisbati 1AA:2Aa:1aa, fenotip bo'yicha esa 3 dominant : 1 resessiv."
+  },
+  {
+    "id": "bio-000016", "lang": "uz", "topic": "genetika", "difficulty": "easy",
+    "question": "Resessiv belgi qachon fenotipda namoyon bo'ladi?",
+    "options": ["Geterozigota holatda", "Gomozigota (aa) holatda", "Har doim", "Faqat erkaklarda"],
+    "answer": 1,
+    "explanation": "Resessiv alel dominant alel yo'q bo'lgandagina, ya'ni aa holatida namoyon bo'ladi."
+  },
+  {
+    "id": "bio-000017", "lang": "uz", "topic": "genetika", "difficulty": "medium",
+    "question": "Transkripsiya jarayonida nima sintezlanadi?",
+    "options": ["DNK nusxasi", "Oqsil", "mRNK", "Lipid"],
+    "answer": 2,
+    "explanation": "Transkripsiyada DNK matritsasida mRNK sintezlanadi, oqsil sintezi (translyatsiya) esa ribosomada bo'ladi."
+  },
+  {
+    "id": "bio-000018", "lang": "uz", "topic": "genetika", "difficulty": "easy",
+    "question": "Odamda jinsiy xromosomalar to'plami erkaklarda qanday bo'ladi?",
+    "options": ["XX", "XY", "YY", "XO"],
+    "answer": 1,
+    "explanation": "Erkaklarda XY, ayollarda XX jinsiy xromosomalar bor."
+  },
+  {
+    "id": "bio-000019", "lang": "uz", "topic": "genetika", "difficulty": "medium",
+    "question": "Genetik kodning bitta tripleti (kodoni) nechta nukleotiddan iborat?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 2,
+    "explanation": "Bitta kodon 3 ta ketma-ket nukleotiddan iborat va bitta aminokislotani kodlaydi."
+  },
+  {
+    "id": "bio-000020", "lang": "uz", "topic": "genetika", "difficulty": "easy",
+    "question": "Organizmning barcha genlari yig'indisi nima deb ataladi?",
+    "options": ["Fenotip", "Genotip", "Kariotip", "Genofond"],
+    "answer": 1,
+    "explanation": "Genotip organizmning irsiy asosini, fenotip esa tashqi va ichki belgilarini ifodalaydi."
+  }
+    ]
