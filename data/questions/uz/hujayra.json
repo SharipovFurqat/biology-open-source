@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bio-000001", "lang": "uz", "topic": "hujayra", "difficulty": "easy",
+    "question": "Hujayraning energiya markazi qaysi organoid?",
+    "options": ["Ribosoma", "Mitoxondriya", "Lizosoma", "Yadro"],
+    "answer": 1,
+    "explanation": "Mitoxondriyada ATF sintezlanadi."
+  },
+  {
+    "id": "bio-000002", "lang": "uz", "topic": "hujayra", "difficulty": "easy",
+    "question": "Oqsil sintezi qaysi organoidda sodir bo'ladi?",
+    "options": ["Ribosoma", "Lizosoma", "Vakuola", "Sentriola"],
+    "answer": 0,
+    "explanation": "Ribosomalarda aminokislotalardan oqsil yig'iladi."
+  },
+  {
+    "id": "bio-000003", "lang": "uz", "topic": "hujayra", "difficulty": "easy",
+    "question": "Irsiy axborot (DNK) asosan qayerda saqlanadi?",
+    "options": ["Lizosoma", "Ribosoma", "Yadro", "Vakuola"],
+    "answer": 2,
+    "explanation": "Eukariot hujayralarda DNK asosan yadroda joylashgan."
+  },
+  {
+    "id": "bio-000004", "lang": "uz", "topic": "hujayra", "difficulty": "easy",
+    "question": "Fotosintez qaysi organoidda amalga oshadi?",
+    "options": ["Mitoxondriya", "Xloroplast", "Golji kompleksi", "Sentriola"],
+    "answer": 1,
+    "explanation": "Xloroplastlarda xlorofill yorug'lik energiyasini yutadi."
+  },
+  {
+    "id": "bio-000005", "lang": "uz", "topic": "hujayra", "difficulty": "easy",
+    "question": "Moddalarning hujayraga kirishi va chiqishini qaysi tuzilma boshqaradi?",
+    "options": ["Plazmatik membrana", "Yadrocha", "Ribosoma", "Sitoskelet"],
+    "answer": 0,
+    "explanation": "Plazmatik membrana tanlab o'tkazuvchan to'siq vazifasini bajaradi."
+  },
+  {
+    "id": "bio-000006", "lang": "uz", "topic": "hujayra", "difficulty": "medium",
+    "question": "Quyidagilardan qaysi biri o'simlik hujayrasida bor, hayvon hujayrasida yo'q?",
+    "options": ["Yadro", "Mitoxondriya", "Sellyulozali hujayra devori", "Ribosoma"],
+    "answer": 2,
+    "explanation": "Hujayra devori o'simliklarga shakl va mustahkamlik beradi."
+  },
+  {
+    "id": "bio-000007", "lang": "uz", "topic": "hujayra", "difficulty": "medium",
+    "question": "Hazm qiluvchi fermentlarni saqlaydigan organoid qaysi?",
+    "options": ["Ribosoma", "Yadro", "Sentriola", "Lizosoma"],
+    "answer": 3,
+    "explanation": "Lizosomalar hujayra ichida moddalarni parchalaydi."
+  },
+  {
+    "id": "bio-000008", "lang": "uz", "topic": "hujayra", "difficulty": "medium",
+    "question": "Prokariot hujayralarda quyidagilardan qaysi biri bo'lmaydi?",
+    "options": ["Ribosoma", "Membrana bilan o'ralgan yadro", "Plazmatik membrana", "Sitoplazma"],
+    "answer": 1,
+    "explanation": "Prokariotlarda DNK membrana bilan o'ralgan yadroda emas, nukleoidda joylashadi."
+  },
+  {
+    "id": "bio-000009", "lang": "uz", "topic": "hujayra", "difficulty": "easy",
+    "question": "Mitoz natijasida bitta hujayradan nechta hujayra hosil bo'ladi?",
+    "options": ["1", "2", "4", "8"],
+    "answer": 1,
+    "explanation": "Mitozda bitta ona hujayradan ikkita genetik bir xil qiz hujayra hosil bo'ladi."
+  },
+  {
+    "id": "bio-000010", "lang": "uz", "topic": "hujayra", "difficulty": "medium",
+    "question": "Oqsillarni o'zgartirish, saralash va qadoqlash qaysi organoidda sodir bo'ladi?",
+    "options": ["Golji kompleksi", "Lizosoma", "Ribosoma", "Mitoxondriya"],
+    "answer": 0,
+    "explanation": "Golji kompleksi moddalarni pufakchalarga o'rab, kerakli joyga yuboradi."
+  }
+]
